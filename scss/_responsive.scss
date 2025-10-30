@@ -1,0 +1,450 @@
+/* ----------  LG ---------- */
+@media (max-width: 1200px) {
+  .bodyhome header {
+    background-image: url(../img/headers/headerhueso.png);
+    background-size: cover;
+    background-position: center;
+  }
+
+  .intro {
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 0;
+  }
+
+  .card {
+    width: 240px;
+    margin: 0 auto;
+  }
+
+  .seccioneshome .row {
+    --bs-gutter-y: 3rem;
+    justify-content: center;
+  }
+
+  footer.container {
+    padding-inline: 2rem;
+    gap: 2rem;
+  }
+}
+
+/* ----------  MD ---------- */
+@media (max-width: 991px) {
+  .bodyhome header {
+    height: 16vh !important;
+    background-image: url(../img/headers/banner-responsive.png) !important; 
+    background-size: cover;
+    background-position: top;
+  }
+
+  .intro {
+    height: 75vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 0;
+  }
+
+  .card {
+    width: 200px;
+    margin: 0 auto;
+  }
+
+  .seccioneshome .row {
+    --bs-gutter-y: 2.5rem;
+    justify-content: center;
+  }
+
+  footer.container {
+    flex-wrap: wrap;
+    row-gap: 1rem;
+  }
+
+  footer.container > div {
+    flex: 1 1 45%;
+  }
+
+  .redes {
+    justify-content: center;
+  }
+
+  .vinculosfooter {
+    text-align: center;
+
+    ul {
+      align-items: center;
+      text-align: center;
+    }
+  }
+}
+
+/* ----------  SM ---------- */
+@media (max-width: 768px) {
+  .bodyhome header {
+    height: 15vh;
+    background-image: url(../img/headers/banner-responsive.png); 
+    background-size: cover;
+    background-position: center;
+  }
+
+  .intro {
+    height: 70vh;
+    text-align: center;
+  }
+
+  .card {
+    width: 160px;
+    margin: 0 auto;
+  }
+
+  .seccioneshome .row {
+    --bs-gutter-y: 2rem;
+    justify-content: center;
+  }
+
+  footer.container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 1rem;
+  }
+
+  .redes {
+    justify-content: center;
+
+    a {
+      width: 36px;
+      height: 36px;
+
+      img {
+        width: 18px;
+        height: 18px;
+      }
+    }
+  }
+
+  footer.container a img {
+    width: 84px;
+  }
+
+  .vinculosfooter {
+    width: 100%;
+
+    ul {
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+      margin: 0;
+      padding: 0;
+    }
+
+    a {
+      display: inline-block;
+      padding: 0.25rem 0.5rem;
+    }
+  }
+}
+
+@media (max-width: 576px) {
+    .intro {
+    width: 50vh !important;
+    text-align: center;
+  }
+
+    .intro h1{
+    width: 50vh !important;
+    text-align: center;
+  }
+
+      .card {
+    max-width: 300px !important;
+    max-height: 550px;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 400px) {
+    .intro {
+    width: 40vh !important;
+    text-align: center;
+  }
+
+    .intro h1{
+    width: 40vh !important;
+    text-align: center;
+  }
+
+    .card {
+    max-width: 300px !important;
+    max-height: 550px;
+    margin: 0 auto;
+  }
+
+
+}
+
+// ---------- DESTINOS ------------ //
+
+
+/* ----------  MD ---------- */
+@media (max-width: 991px) {
+
+    .articlesdestinos figcaption {
+    text-align: center !important;
+  }
+    .articlesdestinos p {
+    text-align: left !important;
+  }
+
+  .articlesdestinos .row {
+    justify-content: center !important;
+    text-align: center;
+  }
+
+  .articlesdestinos .gallery {
+    margin: 0 auto;
+  }
+
+  .articlesdestinos figure {
+    width: 70vw!important;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .articlesdestinos .gallery a {
+    display: none; 
+  }
+
+  .articlesdestinos .gallery a:nth-child(-n + 3) {
+    display: block; 
+  }
+
+  .articlesdestinos .gallery {
+    width: 70vw !important;
+    margin: 0 auto;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 12px;
+  }
+
+  .articlesdestinos .gallery img {
+    width: 100%;
+    height: 220px; 
+    object-fit: cover; 
+    border-radius: 15px;
+  }
+}
+
+
+
+/* ----------  XS ---------- */
+@media (max-width: 576px) {
+    .articlesdestinos figcaption {
+    text-align: center !important;
+  }
+    .articlesdestinos p {
+    text-align: left !important;
+  }
+
+  .articlesdestinos .gallery {
+    width: 95vw !important;
+    margin: 0 auto !important;
+    display: grid !important;
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 10px !important;
+  }
+
+  .articlesdestinos .gallery a {
+    display: none !important;
+  }
+
+  .articlesdestinos .gallery a:nth-child(-n + 2) {
+    display: block !important;
+  }
+
+  .articlesdestinos .gallery img {
+    width: 100% !important;
+    height: 200px !important;
+    object-fit: cover !important;
+    border-radius: 12px !important;
+  }
+
+   .articlesdestinos figure {
+    width: 80vw!important;
+    margin: 0 auto;
+    text-align: center;
+  }
+}
+
+
+/* ----------  XXS ---------- */
+@media (max-width: 400px) {
+
+  .articlesdestinos figcaption {
+    text-align: center !important;
+  }
+    .articlesdestinos p {
+    text-align: left !important;
+  }
+
+  .articlesdestinos .gallery {
+    width: 90vw !important;
+    margin: 0 auto !important;
+    display: grid !important;
+    grid-template-columns: 1fr !important; 
+    gap: 8px !important;
+  }
+
+  .articlesdestinos .gallery a {
+    display: none !important; 
+  }
+
+  .articlesdestinos .gallery a:nth-child(1) {
+    display: block !important; 
+  }
+
+  .articlesdestinos .gallery img {
+    width: 100% !important;
+    height: 220px !important;
+    object-fit: cover !important;
+    border-radius: 10px !important;
+  }
+}
+
+/* ---------- TRANSPORTE ---------- */
+
+
+/* ===== (hasta 1200px) ===== */
+@media (max-width: 1200px) {
+  .seccionestransporte {
+    gap: 30px;
+
+    figure {
+      width: 45%;
+    }
+  }
+
+  .seccionestransporte2 figure {
+    width: 25%;
+  }
+}
+
+/* ===== (hasta 991px) ===== */
+@media (max-width: 991px) {
+  .seccionestransporte {
+    flex-direction: column;
+    align-items: center;
+
+    figure {
+      width: 90% !important;
+      max-width: 650px;
+      padding: 1.5rem;
+      text-align: center;
+
+      img {
+        width: 100%;
+        max-width: 400px;
+        height: auto;
+        margin: 0 auto 1rem;
+        border-radius: 12px;
+      }
+
+      .texto {
+        text-align: left;
+        margin: 0 auto;
+        max-width: 90%;
+
+        ul li {
+          font-size: 15px;
+          line-height: 1.5;
+        }
+      }
+    }
+  }
+
+  .seccionestransporte2 {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+
+    figure {
+      flex: 1 1 45%;
+      max-width: 45%;
+      padding: 1.2rem;
+
+      img {
+        width: 100%;
+        height: auto;
+      }
+    }
+  }
+}
+
+/* =====  (hasta 576px) ===== */
+@media (max-width: 576px) {
+  .seccionestransporte {
+    gap: 1.5rem;
+
+    figure {
+      width: 70vw !important;
+      max-width: 400px;
+      padding: 1rem;
+
+      img {
+        width: 100%;
+        height: auto;
+      }
+
+      .texto ul li {
+        font-size: 14px;
+      }
+    }
+  }
+
+  .seccionestransporte2 {
+    flex-direction: column;
+    align-items: center;
+
+    figure {
+      width: 80vw !important;
+      padding: 1rem;
+    }
+  }
+}
+
+/* ===== (hasta 400px) ===== */
+@media (max-width: 400px) {
+  .seccionestransporte figure {
+    padding: 0.8rem;
+
+    .texto ul li {
+      font-size: 13px;
+      line-height: 1.4;
+    }
+  }
+
+  .seccionestransporte2 figure {
+    width: 100%;
+    max-width: 100%;
+    padding: 0.8rem;
+
+    figcaption {
+      font-size: 15px;
+    }
+
+    p {
+      font-size: 13px;
+    }
+  }
+}
+  
+  
+
+
+
+
+
+
+
+

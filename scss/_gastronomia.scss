@@ -1,0 +1,104 @@
+/* ===== Gastronomía ===== */
+.gastro-page {
+  background-color: $color-fondo;
+
+  header {
+    background-image: url(../img/headers/banner-responsive.png);
+    background-size: cover;
+    background-position: center;
+    height: auto;
+    min-height: unset;
+    box-shadow: none;
+  }
+
+  .navbar {
+    background: transparent !important;
+    padding: 1rem 2rem;
+  }
+
+  .contenedorgastro {
+    width: 100%;
+  }
+
+  .descripcionprincipalgastro {
+    width: auto;
+    height: 50vh !important;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 80px auto;
+    border-radius: 25px;
+    background-color: $color-fondo;
+    color:black;
+    font-family: "Montserrat", sans-serif;
+    font-size: 18px;
+    line-height: 24px;
+    text-align: center;
+    
+
+    div {
+      width: 60%;
+      margin: 0 auto;
+
+      .h1gastro {
+        font-family: "Sora", sans-serif;
+        font-weight: 500;
+        font-size: 28px;
+        text-align: center;
+        margin-bottom: 25px;
+        color: $color-principal;
+      }
+    }
+  }
+
+  .seccionesgastro {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+    padding: 0 2rem;
+    margin-bottom: 80px;
+
+    figure {
+      @extend %card-base;
+      width: 15%;
+      min-width: 240px;
+      text-align: center;
+
+      img {
+        width: 100%;
+        border-radius: 15px;
+        margin-bottom: 10px;
+      }
+
+      figcaption {
+        font-size: 20px;
+        font-weight: 600;
+        color: $color-principal;
+        margin-bottom: 10px;
+      }
+
+      p {
+        font-size: 16px;
+        line-height: 22px;
+        color: $color-texto;
+        margin-bottom: 20px;
+      }
+
+      a {
+        color: $color-secundario;
+        background-color: $color-principal;
+        padding: 0.5rem 1rem;
+        border-radius: 8px;
+        text-decoration: none;
+        display: inline-block;
+        font-weight: 500;
+        transition: background-color 0.3s ease;
+
+        &:hover {
+          background-color: darken($color-principal, 10%);
+        }
+      }
+    }
+  }
+}

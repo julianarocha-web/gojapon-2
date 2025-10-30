@@ -1,0 +1,94 @@
+@import "variables";
+
+
+
+.vinculosfooter {
+  ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+
+    li {
+      margin-bottom: 0.3rem;
+
+      a {
+        color: $color-texto;
+        text-decoration: none;
+        font-family: $font-principal;
+        position: relative;
+        transition: color 0.3s ease;
+
+        
+        &::after {
+          content: "";
+          position: absolute;
+          left: 0;
+          bottom: -2px;
+          width: 0;
+          height: 2px;
+          background-color: $color-principal;
+          transition: width 0.3s ease;
+        }
+
+        &:hover {
+          color: $color-principal-hover;
+
+          &::after {
+            width: 100%;
+          }
+        }
+      }
+    }
+  }
+}
+
+.redes {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+
+  a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: rgba($color-principal, 0.1);
+    transition: all 0.3s ease;
+    border: 1px solid transparent;
+
+    img {
+      width: 20px;
+      height: 20px;
+      transition: transform 0.3s ease;
+      margin: 0;
+    }
+
+    &:hover {
+      background-color: $color-principal;
+      border-color: $color-principal;
+      transform: translateY(-3px);
+      box-shadow: 0 4px 10px rgba($color-principal, 0.2);
+
+      img {
+        transform: scale(1.1);
+        filter: brightness(0) invert(1); // volví blanco el icono
+      }
+    }
+}
+}
+
+footer {
+  a img {
+    display: block;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 10px;
+
+    &:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+    }
+  }
+}

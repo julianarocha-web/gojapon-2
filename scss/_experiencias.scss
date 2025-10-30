@@ -1,0 +1,97 @@
+/* ===== para extend ===== */
+%card-base {
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  background-color: $color-secundario;
+  padding: 22px 24px;
+}
+
+/* ===== Experiencias ===== */
+.experiencias-page {
+  background-color: $color-fondo;
+
+  header {
+    background-image: url(../img/headers/banner-responsive.png);
+    background-size: cover;
+    background-position: center;
+    height: auto;
+    min-height: unset;
+    box-shadow: none;
+  }
+
+  .navbar {
+    background: transparent !important;
+    padding: 1rem 2rem;
+  }
+
+  .contenedorexperiencias {
+    width: 100%;
+  }
+
+  /* Título principal */
+  .h1experiencias {
+    width: 60%;
+    height: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: $color-fondo;
+    margin: 80px auto;
+    border-radius: 25px;
+
+    h1 {
+      color: $color-principal;
+      padding: 0;
+    }
+  }
+
+  /* ===== Sección principal ===== */
+  .articlesexperiencias {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+    padding: 20px;
+
+    figure {
+      @extend %card-base;
+      width: 20%;
+      min-width: 250px;
+      text-align: center;
+      margin-bottom: 80px;
+      transition: transform 0.3s ease;
+
+      &:hover {
+        transform: scale(1.02);
+      }
+
+      img {
+        width: 100%;
+        height: auto;
+        border-radius: 15px;
+        display: block;
+        margin: 0 auto 10px auto;
+      }
+
+      figcaption {
+        font-size: 1.1rem;
+        font-weight: 600;
+        margin-top: 10px;
+        color: $color-principal;
+      }
+
+      p {
+        font-size: 0.95rem;
+        line-height: 1.5;
+        font-family: "Montserrat", sans-serif;
+        font-weight: 500;
+        margin-top: 10px;
+      }
+
+      .primerparrafo {
+        font-weight: 600;
+        color: darken($color-principal, 10%);
+      }
+    }
+  }
+}

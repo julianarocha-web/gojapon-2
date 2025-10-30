@@ -1,0 +1,173 @@
+.transporte-page {
+  background-color: $color-fondo;
+
+  header {
+    background-image: url(../img/headers/banner-responsive.png);
+    background-size: cover;
+    background-position: center;
+    height: auto;
+    box-shadow: none;
+    min-height: unset;
+  }
+
+  .navbar {
+    background: transparent !important;
+    padding: 1rem 2rem;
+  }
+
+  /* ---------- Título ---------- */
+  .contenedortitulo {
+    width: 100%;
+  }
+
+  .h1transporte {
+    width: 60%;
+    height: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: $color-fondo;
+    margin: 80px auto;
+    border-radius: 25px;
+
+    h1 {
+      color: $color-principal;
+      padding: 0;
+    }
+  }
+
+  .h3transporte {
+    font-family: "Sora", sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+  }
+
+  .h4transporte {
+    text-align: center;
+    font-family: "Sora", sans-serif;
+    font-weight: 500;
+    margin: 100px;
+    color: $color-principal;
+  }
+
+  /* ---------- Sección 1 (Tren y Metro) ---------- */
+  .seccionestransporte {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 40px;
+    padding: 20px;
+
+    figure {
+      @extend %card-base;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center !important;
+      width: 35%;
+      border-radius: 20px;
+      padding: 2rem;
+      text-align: center;
+      background-color: rgba($color-principal, 0.08);
+      box-sizing: border-box;
+      min-height: fit-content;
+      overflow: hidden;
+      position: relative;
+
+      figcaption {
+        font-size: 1.3rem;
+        font-weight: 700;
+        margin-bottom: 15px;
+        color: $color-principal;
+        text-align: center;
+      }
+
+      img {
+        width: 300px;
+        height: auto;
+        border-radius: 15px;
+        object-fit: cover;
+        margin-bottom: 1rem;
+      }
+
+      .texto {
+        flex: 1;
+        text-align: left;
+        width: 100%;
+
+        p {
+          font-size: 16px;
+          line-height: 22px;
+          margin-bottom: 15px;
+        }
+
+        ul {
+          padding-left: 1rem;
+
+          li {
+            display: flex;
+            align-items: baseline;
+            gap: 8px;
+            line-height: 1.4;
+            font-size: 15px;
+
+            strong {
+              font-weight: 700;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  /* ---------- Sección 2 (Tarjetas) ---------- */
+  .seccionestransporte2 {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 40px;
+    padding: 20px;
+
+    figure {
+      @extend %card-base;
+      width: 20%;
+      border-radius: 20px;
+      text-align: center;
+
+      img {
+        width: 100%;
+        border-radius: 15px;
+        margin-bottom: 15px;
+      }
+
+      figcaption {
+        font-size: 20px;
+        text-align: center;
+        padding-top: 5px;
+        padding-bottom: 10px;
+        color: $color-principal;
+      }
+
+      p {
+        font-size: 16px;
+        line-height: 22px;
+        margin-bottom: 15px;
+      }
+
+      a {
+        color: $color-secundario;
+        background-color: $color-principal;
+        padding: 6px 12px;
+        border-radius: 8px;
+        text-decoration: none;
+        display: inline-block;
+        margin-top: 10px;
+        transition: all 0.3s ease;
+
+        &:hover {
+          background-color: darken($color-principal, 8%);
+        }
+      }
+    }
+  }
+}
